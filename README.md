@@ -11,7 +11,7 @@
 ---
 
 ### ⚡ CURRENT TARGET: Profile DataBase
-**Branch:** `ShadowbytePrjkt` | **Status:** `Initial Final`
+**Branch:** `ShadowbytePrjkt` | **Status:** `Stable Final Release`
 > *"Compiled In Silence, Released Among the Stars"*
 
 ---
