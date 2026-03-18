@@ -1,7 +1,5 @@
 <div align="center">
 
-![chisa-wuwa](https://github.com/user-attachments/assets/f58431f9-485f-4da8-982e-2b2a1015cc18)
-
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1000&color=FF3131&center=true&vCenter=true&width=500&lines=SYSTEM+ONLINE...;I'm+Andrei+(XTENSEI);Builder+%26+Porting;GrayRavens+Project" alt="Typing SVG" />
 
 <p align="center">
