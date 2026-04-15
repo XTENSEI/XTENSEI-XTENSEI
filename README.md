@@ -1,59 +1,28 @@
-<div align="center">
+# 💫 About Me:
+Currently learning Android Device trees<br>GKI kernel developer<br>Custom recovery builder<br>Interested in custom roms<br>Just another lazy developer <br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1000&color=FF3131&center=true&vCenter=true&width=500&lines=SYSTEM+ONLINE...;I'm+Andrei+(XTENSEI);Builder+%26+Porting;GrayRavens+Project" alt="Typing SVG" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=XTENSEI&style=flat-square&color=FF3131&label=NODE+ACCESS" alt="Profile views" />
-</p>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=XTENSEI&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=XTENSEI&theme=shadow_blue&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=XTENSEI&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
----
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=XTENSEI&theme=shadow_blue&no-frame=false&no-bg=false&margin-w=4)
 
-### ⚡ CURRENT TARGET: Profile DataBase
-**Branch:** `ShadowbytePrjkt` | **Status:** `Stable Final Release`
-> *"Compiled In Silence, Released Among the Stars"*
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
----
-
-### 🛠️ TECH STACK & CORE NODES
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/AOSP-00FFAA?style=for-the-badge&logo=android&logoColor=black" />
-  <img src="https://img.shields.io/badge/ROM_Porting-FF6B6B?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/PBRP-9C27B0?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GKI_Maintaining-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=XTENSEI&limit=5&theme=shadow_blue&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=XTENSEI&icon=3)](https://visitcount.itsvg.in)
 
-### 📂 SYSTEM OPERATIONS
-- 🛠️ **Porting:** OEM & Custom ROMs for MediaTek platforms.
-- ⚡ **GrayRavens:** Lead Maintainer for GrayRavens GKI.
-- 💠 **Recoveries:** Building customized PBRP/TWRP trees.
-- 🧬 **Kernel:** Exploring what features kernels have in secret.
+  ## 💰 You can help me by Donating
+  [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/itzdreiix6532) 
 
----
-
-### 📊 TELEMETRY (XTENSEI)
-
-![XTENSEI's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=XTENSEI&bg_color=0d1117&color=FF3131&line=FF3131&point=ffffff&area=true&hide_border=true)
-
----
-
-### 📫 ESTABLISH CONNECTION
-
-<p align="center">
-  <a href="https://github.com/XTENSEI">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://t.me/andrei0514">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @andrei0514" />
-  </a>
-</p>
-
-<br>
-
-**Shadowbyte has touched this profile.** 🚀
-
-</div>
+  
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
