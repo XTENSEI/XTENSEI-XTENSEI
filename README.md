@@ -15,9 +15,6 @@ Currently learning Android Device trees<br>GKI kernel developer<br>Custom recove
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=XTENSEI&limit=5&theme=shadow_blue&combine_all_yearly_contributions=true)
-
 ---
 [![](https://komarev.com/ghpvc/?username=XTENSEI&icon=3)](https://visitcount.itsvg.in)
 
